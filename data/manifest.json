@@ -1,12 +1,12 @@
 {
   "project": "vic-heat-health-sentinel",
-  "access_date": "2026-12-09",
-  "access_time_melbourne": "2026-12-09T15:58:36+1100",
+  "access_date": "2026-12-10",
+  "access_time_melbourne": "2026-12-10T19:58:06+1100",
   "notes": {
     "history_start": "2016-01-01",
     "history_end": "2026-10-30",
-    "forecast_start": "2026-12-09",
-    "forecast_end": "2026-12-23",
+    "forecast_start": "2026-12-10",
+    "forecast_end": "2026-12-25",
     "lga_sample_points": 80,
     "history_failures": [],
     "forecast_failures": [],
@@ -42,15 +42,15 @@
     },
     {
       "path": "data/snapshot/forecast_daily.parquet",
-      "rows": 1200,
-      "bytes": 11258,
-      "sha256": "76ed1e1bfca5b1ac1c856ae868077035ac40266e2c2acac59a98a226c133669e"
+      "rows": 1280,
+      "bytes": 11624,
+      "sha256": "31f5d8ae7de0b15711153d4e6bf3f1438f2e75571aa4283c6fbbb56fe3da348d"
     },
     {
       "path": "data/snapshot/air_quality_daily.parquet",
       "rows": 400,
-      "bytes": 5771,
-      "sha256": "4e977de7a53c6fd6f986d13beaf10d9cd6e389507fa0e62e94d4a9cbee4f5794"
+      "bytes": 5684,
+      "sha256": "519095fb5d339bc956364362edd63b0b20412259692bb7657338cbf8aec153eb"
     },
     {
       "path": "data/snapshot/history_meta.json",
@@ -62,7 +62,7 @@
       "path": "data/snapshot/run_notes.json",
       "rows": 1,
       "bytes": 456,
-      "sha256": "c8f1035836a11ea81755e64fa1c58b2052fbd96f5f59877336bc94d13273be09"
+      "sha256": "087de550227309456f1d43b877ecc83d9d5d57386372101d2dc0126f08ae5fbf"
     }
   ],
   "sources": [
@@ -71,8 +71,8 @@
       "publisher": "Open-Meteo",
       "url": "https://api.open-meteo.com/v1/forecast",
       "licence": "CC BY 4.0",
-      "coverage": "Daily temperature at one interior point in each Victorian LGA, 2026-12-09 to 2026-12-23",
-      "access_date": "2026-12-09",
+      "coverage": "Daily temperature at one interior point in each Victorian LGA, 2026-12-10 to 2026-12-25",
+      "access_date": "2026-12-10",
       "free": true,
       "notes": "No API key. Upstream weather models via Open-Meteo."
     },
@@ -82,7 +82,7 @@
       "url": "https://archive-api.open-meteo.com/v1/archive",
       "licence": "CC BY 4.0",
       "coverage": "Daily temperature, 2016-01-01 to 2026-10-30, one interior point per Victorian LGA",
-      "access_date": "2026-12-09",
+      "access_date": "2026-12-10",
       "free": true,
       "notes": "ERA5 reanalysis lags the present by several days, so the archive end date is the last day the API returned."
     },
@@ -92,7 +92,7 @@
       "url": "https://air-quality-api.open-meteo.com/v1/air-quality",
       "licence": "CC BY 4.0",
       "coverage": "Hourly PM2.5 and ozone, aggregated to local days, next 5 days, one point per Victorian LGA",
-      "access_date": "2026-12-09",
+      "access_date": "2026-12-10",
       "free": true,
       "notes": "Smoke is not a separate field. Fine-particle pollution (PM2.5) is the smoke proxy. EPA Victoria's keyed API is not used."
     },
@@ -102,7 +102,7 @@
       "url": "https://geo.abs.gov.au/arcgis/rest/services/ASGS2021/LGA/MapServer",
       "licence": "CC BY 4.0",
       "coverage": "Victorian LGA boundaries, generalised for the map, GDA2020 via Web Mercator query returned in WGS84",
-      "access_date": "2026-12-09",
+      "access_date": "2026-12-10",
       "free": true,
       "notes": "Geometry simplified with maxAllowableOffset 0.008 degrees for the dashboard."
     },
@@ -112,7 +112,7 @@
       "url": "https://geo.abs.gov.au/arcgis/rest/services/Hosted/ABS_2021_Census_G01_LGA/FeatureServer",
       "licence": "CC BY 4.0",
       "coverage": "Usual-resident population, children aged 0-4, and ages 65-74, 75-84 and 85+ by Victorian LGA",
-      "access_date": "2026-12-09",
+      "access_date": "2026-12-10",
       "free": true,
       "notes": "Small random adjustments are applied by the ABS to protect privacy."
     },
@@ -122,7 +122,7 @@
       "url": "https://geo.abs.gov.au/arcgis/rest/services/Hosted/ABS_Income_including_government_allowances_by_2021_LGA/FeatureServer",
       "licence": "CC BY 4.0",
       "coverage": "Median equivalised household income and the share of households under $500 a week, Victorian LGAs",
-      "access_date": "2026-12-09",
+      "access_date": "2026-12-10",
       "free": true,
       "notes": "Equivalised total household income, Census 2021."
     },
@@ -132,7 +132,7 @@
       "url": "https://geo.abs.gov.au/arcgis/rest/services/Hosted/ABS_Family_and_community_by_2021_LGA_Nov_2023/FeatureServer",
       "licence": "CC BY 4.0",
       "coverage": "Lone-person households and total households by Victorian LGA",
-      "access_date": "2026-12-09",
+      "access_date": "2026-12-10",
       "free": true,
       "notes": "Table field hhtype_22021 is lone-person households."
     },
@@ -142,7 +142,7 @@
       "url": "https://www.health.vic.gov.au/environmental-health/heat-health-warning",
       "licence": "Public government page, cited; not a bulk download",
       "coverage": "District thresholds 30, 32 and 34\u00b0C and the council-to-district list",
-      "access_date": "2026-12-09",
+      "access_date": "2026-12-10",
       "free": true,
       "notes": "Used only as the published temperature cut-offs. No health-outcome microdata."
     }
