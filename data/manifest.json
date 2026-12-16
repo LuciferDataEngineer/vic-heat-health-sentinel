@@ -1,12 +1,12 @@
 {
   "project": "vic-heat-health-sentinel",
   "access_date": "2026-12-16",
-  "access_time_melbourne": "2026-12-16T02:03:07+1100",
+  "access_time_melbourne": "2026-12-16T20:17:12+1100",
   "notes": {
     "history_start": "2016-01-01",
     "history_end": "2026-10-30",
     "forecast_start": "2026-12-16",
-    "forecast_end": "2026-12-30",
+    "forecast_end": "2026-12-31",
     "lga_sample_points": 80,
     "history_failures": [],
     "forecast_failures": [],
@@ -42,15 +42,15 @@
     },
     {
       "path": "data/snapshot/forecast_daily.parquet",
-      "rows": 1200,
-      "bytes": 10732,
-      "sha256": "9233e382159cb27a3d1fc73579a98a3f1f648a0d76d7687e4df3faf34849aca3"
+      "rows": 1280,
+      "bytes": 11150,
+      "sha256": "a34711f8e40d2131a3404a6826eb7d1decf38ba3c86b9dc00b504654c5c0415b"
     },
     {
       "path": "data/snapshot/air_quality_daily.parquet",
       "rows": 400,
-      "bytes": 5826,
-      "sha256": "3a6a012df63b9249c8eb4a4e1d7f06e9256222a40d5acebaf8a6a6e9b78a9f43"
+      "bytes": 5870,
+      "sha256": "f42668242cfa0c902b272de9a5523cffa4e786e61f5aeef73b25bcb9a5fe67c1"
     },
     {
       "path": "data/snapshot/history_meta.json",
@@ -62,7 +62,7 @@
       "path": "data/snapshot/run_notes.json",
       "rows": 1,
       "bytes": 456,
-      "sha256": "207f06e9cc4324f1b7748de59e549f526a550a1b768c2e5d2fa7bf174e9132fb"
+      "sha256": "4ca52b5a8a1d9b8395a4d480967edb7df59f7f3802909a4b6b0a20b7102747b8"
     }
   ],
   "sources": [
@@ -71,7 +71,7 @@
       "publisher": "Open-Meteo",
       "url": "https://api.open-meteo.com/v1/forecast",
       "licence": "CC BY 4.0",
-      "coverage": "Daily temperature at one interior point in each Victorian LGA, 2026-12-16 to 2026-12-30",
+      "coverage": "Daily temperature at one interior point in each Victorian LGA, 2026-12-16 to 2026-12-31",
       "access_date": "2026-12-16",
       "free": true,
       "notes": "No API key. Upstream weather models via Open-Meteo."

@@ -2,7 +2,7 @@
   "history_start": "2016-01-01",
   "history_end": "2026-10-30",
   "forecast_start": "2026-12-16",
-  "forecast_end": "2026-12-30",
+  "forecast_end": "2026-12-31",
   "lga_sample_points": 80,
   "history_failures": [],
   "forecast_failures": [],
